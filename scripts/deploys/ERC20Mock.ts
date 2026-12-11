@@ -1,6 +1,5 @@
 import { ethers } from "hardhat";
-
-const TOKENS_RECEIVER = "0x28227b7CC798A98155162037Fec822AA138ac0EB";
+import { SAFE_ADDR } from "../configs/constants";
 
 async function main() {
   const [deployer] = await ethers.getSigners();
@@ -14,7 +13,9 @@ async function main() {
   const tokenAddress = await ERC20MockContract.getAddress();
   console.log("ERC20Mock deployed to:", tokenAddress);
 
-  await ERC20MockContract.mint(TOKENS_RECEIVER, "500000000000"); // 500k tokens
+  const mintTx = await ERC20MockContract.mint(SAFE_ADDR, "500000000000"); // 500k tokens
+  await mintTx.wait();
+  console.log("Minted 500k tokens to", SAFE_ADDR);
 }
 
 main()
