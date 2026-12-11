@@ -42,7 +42,7 @@ const config: HardhatUserConfig = {
     },
     base: {
       chainId: 8453,
-      url: "https://mainnet.base.org",
+      url: process.env.BASE_RPC_URL || "https://base.gateway.tenderly.co",
       accounts,
     },
   },
