@@ -35,7 +35,7 @@ const config: HardhatUserConfig = {
     },
     baseSepolia: {
       chainId: 84532,
-      url: "https://base-sepolia.drpc.org",
+      url: "https://sepolia.base.org",
       accounts,
     },
     base: {
