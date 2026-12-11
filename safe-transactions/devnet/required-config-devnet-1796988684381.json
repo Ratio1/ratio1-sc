@@ -1,0 +1,366 @@
+{
+  "version": "1.0",
+  "chainId": "84532",
+  "createdAt": 1796988684381,
+  "meta": {
+    "name": "Ratio1 devnet required config",
+    "description": "Required post-deploy configuration. Excludes addOracle and setMinimumRequiredSignatures.",
+    "txBuilderVersion": "1.0.0",
+    "createdFromSafeAddress": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+    "createdFromOwnerAddress": "",
+    "checksum": ""
+  },
+  "transactions": [
+    {
+      "to": "0xeE606BACd92b099fD5e55DEDfF5F7E7C2d377219",
+      "value": "0",
+      "data": "0xdbfacbab000000000000000000000000d7dce58326dbfbaf9899238c84c65c5ef2d36a24",
+      "contractMethod": {
+        "name": "setMndContract",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "mndContract",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "mndContract": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24"
+      }
+    },
+    {
+      "to": "0xeE606BACd92b099fD5e55DEDfF5F7E7C2d377219",
+      "value": "0",
+      "data": "0xd506b426000000000000000000000000151e79cfd58800d691d1cb07494d8046f224ec51",
+      "contractMethod": {
+        "name": "setNdContract",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "ndContract",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "ndContract": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51"
+      }
+    },
+    {
+      "to": "0xeE606BACd92b099fD5e55DEDfF5F7E7C2d377219",
+      "value": "0",
+      "data": "0xf44637ba0000000000000000000000004ae93dde2968ab4cd92e83c0fb90e70e2aceee19",
+      "contractMethod": {
+        "name": "addBurner",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "account",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "account": "0x4AE93DDE2968AB4cD92e83c0Fb90e70E2AcEEe19"
+      }
+    },
+    {
+      "to": "0x1FC893Fc66534e29D2eaABE66297bb1D7BabAc65",
+      "value": "0",
+      "data": "0xd8952a49000000000000000000000000151e79cfd58800d691d1cb07494d8046f224ec51000000000000000000000000d7dce58326dbfbaf9899238c84c65c5ef2d36a24",
+      "contractMethod": {
+        "name": "setContracts",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "ndContractAddress",
+            "type": "address"
+          },
+          {
+            "name": "mndContractAddress",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "ndContractAddress": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+        "mndContractAddress": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24"
+      }
+    },
+    {
+      "to": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24",
+      "value": "0",
+      "data": "0xa4bbe941000000000000000000000000151e79cfd58800d691d1cb07494d8046f224ec51",
+      "contractMethod": {
+        "name": "setNDContract",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "ndContract_",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "ndContract_": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0x1a233c74000000000000000000000000d7dce58326dbfbaf9899238c84c65c5ef2d36a24",
+      "contractMethod": {
+        "name": "setMNDContract",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "mndContract_",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "mndContract_": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24"
+      }
+    },
+    {
+      "to": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24",
+      "value": "0",
+      "data": "0x6569f4f30000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c46360000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c46360000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c46360000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c46360000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c4636",
+      "contractMethod": {
+        "name": "setCompanyWallets",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "newLpWallet",
+            "type": "address"
+          },
+          {
+            "name": "newExpensesWallet",
+            "type": "address"
+          },
+          {
+            "name": "newMarketingWallet",
+            "type": "address"
+          },
+          {
+            "name": "newGrantsWallet",
+            "type": "address"
+          },
+          {
+            "name": "newCsrWallet",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "newLpWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+        "newExpensesWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+        "newMarketingWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+        "newGrantsWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+        "newCsrWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0x354b15d10000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c46360000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c46360000000000000000000000006832b4b43957a74993e098ab59b769cf1a2c4636",
+      "contractMethod": {
+        "name": "setCompanyWallets",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "newCompanyWallet",
+            "type": "address"
+          },
+          {
+            "name": "newLpWallet",
+            "type": "address"
+          },
+          {
+            "name": "newVatReceiverWallet",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "newCompanyWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+        "newLpWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636",
+        "newVatReceiverWallet": "0x6832b4b43957a74993e098ab59B769cf1A2C4636"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0x791bedcd000000000000000000000000ea8a4b5c86c1a934439e7f67bf08c578a2a3605c",
+      "contractMethod": {
+        "name": "setPoAIManager",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "_poaiManager",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "_poaiManager": "0xEA8a4b5C86C1a934439E7F67bf08C578a2a3605c"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0xdc57df470000000000000000000000006682375ebc1df04676c0c5050934272368e6e8830000000000000000000000002dbb1c70f19ec3d5bc421c2cf2072f0c986eeaab0000000000000000000000009870432dd2757de16ce44149022e0251ce161771",
+      "contractMethod": {
+        "name": "setUniswapParams",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "uniswapV2Router",
+            "type": "address"
+          },
+          {
+            "name": "uniswapV2Pair",
+            "type": "address"
+          },
+          {
+            "name": "usdcAddr",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "uniswapV2Router": "0x6682375ebC1dF04676c0c5050934272368e6e883",
+        "uniswapV2Pair": "0x2DbB1c70F19Ec3d5BC421c2cf2072F0C986eeaAB",
+        "usdcAddr": "0x9870432Dd2757de16CE44149022E0251cE161771"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0x4648ba490000000000000000000000000000000000000000000000000000000000001b58",
+      "contractMethod": {
+        "name": "setDirectAddLpPercentage",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "newDirectAddLpPercentage",
+            "type": "uint256"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "newDirectAddLpPercentage": "7000"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0xd54459500000000000000000000000000000000000000000000000000000000000002710",
+      "contractMethod": {
+        "name": "setMaxAllowedPriceDifference",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "newMaxAllowedPriceDifference",
+            "type": "uint256"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "newMaxAllowedPriceDifference": "10000"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0xd83e91dc000000000000000000000000637a921660143b0736e6da7a5a5c0207a20a8714",
+      "contractMethod": {
+        "name": "setAdoptionOracle",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "adoptionOracle_",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "adoptionOracle_": "0x637A921660143B0736e6dA7a5A5c0207a20a8714"
+      }
+    },
+    {
+      "to": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24",
+      "value": "0",
+      "data": "0xd83e91dc000000000000000000000000637a921660143b0736e6da7a5a5c0207a20a8714",
+      "contractMethod": {
+        "name": "setAdoptionOracle",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "adoptionOracle_",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "adoptionOracle_": "0x637A921660143B0736e6dA7a5A5c0207a20a8714"
+      }
+    },
+    {
+      "to": "0xEA8a4b5C86C1a934439E7F67bf08C578a2a3605c",
+      "value": "0",
+      "data": "0xd83e91dc000000000000000000000000637a921660143b0736e6da7a5a5c0207a20a8714",
+      "contractMethod": {
+        "name": "setAdoptionOracle",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "adoptionOracle_",
+            "type": "address"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "adoptionOracle_": "0x637A921660143B0736e6dA7a5A5c0207a20a8714"
+      }
+    },
+    {
+      "to": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "value": "0",
+      "data": "0x55f804b30000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000005d68747470733a2f2f676174657761792e70696e6174612e636c6f75642f697066732f6261666b726569616675363334646371686e7a326c327475376670686f36706532356376616f6b3567727679706934346f78776976336b687a3779000000",
+      "contractMethod": {
+        "name": "setBaseURI",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "baseURI",
+            "type": "string"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "baseURI": "https://gateway.pinata.cloud/ipfs/bafkreiafu634dcqhnz2l2tu7fpho6pe25cvaok5grvypi44oxwiv3khz7y"
+      }
+    },
+    {
+      "to": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24",
+      "value": "0",
+      "data": "0x55f804b30000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000005d68747470733a2f2f676174657761792e70696e6174612e636c6f75642f697066732f6261666b72656962736166747a35377a727a646e6a6f6874736c37667a37716c34626d7a786e376d717162797033746d6665367678667370796a6d000000",
+      "contractMethod": {
+        "name": "setBaseURI",
+        "payable": false,
+        "inputs": [
+          {
+            "name": "baseURI",
+            "type": "string"
+          }
+        ]
+      },
+      "contractInputsValues": {
+        "baseURI": "https://gateway.pinata.cloud/ipfs/bafkreibsaftz57zrzdnjohtsl7fz7ql4bmzxn7mqqbyp3tmfe6vxfspyjm"
+      }
+    }
+  ]
+}

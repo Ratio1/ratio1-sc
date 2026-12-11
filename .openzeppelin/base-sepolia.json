@@ -192,6 +192,41 @@
       "address": "0x37bcEe016624f91013E7014b1d5676c20ac66d19",
       "txHash": "0x1d2f65eb51ef63170abaedb00ea17d0ec842369eb712003f441b532b11121fbc",
       "kind": "transparent"
+    },
+    {
+      "address": "0xd7dcE58326DbFBAF9899238C84c65c5ef2d36A24",
+      "txHash": "0x31eafc5b74907e27b5fb3faece2f9d3cb071a753fbf08fe337af862d23783101",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x151E79cfd58800D691d1Cb07494d8046f224Ec51",
+      "txHash": "0x3c8f3b7586b05cc9faadef137b7ea9ac23a981edede1d20baa56963251e82f91",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xEA8a4b5C86C1a934439E7F67bf08C578a2a3605c",
+      "txHash": "0x4b5b53d031e7921577ebf2d6f6cb9b3d986aa235ae9e69cbe7a0976e1a7243fa",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x637A921660143B0736e6dA7a5A5c0207a20a8714",
+      "txHash": "0x220d2fcd6b9e162e53b5a4f7f992fd04213d588e6c3ae72443e0a7773002b687",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x13f139b502A977f629734004f793dD219E6f7b61",
+      "txHash": "0xa2b78b4de7b2915a08ea2d8b04185df38c4a3334983994fc166e5bf03d4d967a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x272e3E26D9ca927FbD0DdDa3dC254038a7a7196C",
+      "txHash": "0xeb6af12506b002f639b6f2449a1c631c6a47edceb5fb1b90156c83178ee4bd75",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7AaE351849305704ab2fF0759Cf683deae31CE71",
+      "txHash": "0x1227771a5877c0078bca33f5481e604a293916752119d9fbc61cd8ff507c6904",
+      "kind": "transparent"
     }
   ],
   "impls": {
@@ -36160,7 +36195,7 @@
             "label": "burnerContract",
             "offset": 0,
             "slot": "1",
-            "type": "t_contract(IBurnContract)25106",
+            "type": "t_contract(IBurnContract)25414",
             "contract": "GratitudeBurn",
             "src": "contracts/GratitudeBurn.sol:24"
           },
@@ -36168,7 +36203,7 @@
             "label": "apps",
             "offset": 0,
             "slot": "2",
-            "type": "t_mapping(t_bytes32,t_struct(App)25126_storage)",
+            "type": "t_mapping(t_bytes32,t_struct(App)25434_storage)",
             "contract": "GratitudeBurn",
             "src": "contracts/GratitudeBurn.sol:26"
           },
@@ -36316,7 +36351,7 @@
             "label": "bytes32",
             "numberOfBytes": "32"
           },
-          "t_contract(IBurnContract)25106": {
+          "t_contract(IBurnContract)25414": {
             "label": "contract IBurnContract",
             "numberOfBytes": "20"
           },
@@ -36332,7 +36367,7 @@
             "label": "mapping(address => uint256)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_bytes32,t_struct(App)25126_storage)": {
+          "t_mapping(t_bytes32,t_struct(App)25434_storage)": {
             "label": "mapping(bytes32 => struct GratitudeBurn.App)",
             "numberOfBytes": "32"
           },
@@ -36344,7 +36379,7 @@
             "label": "string",
             "numberOfBytes": "32"
           },
-          "t_struct(App)25126_storage": {
+          "t_struct(App)25434_storage": {
             "label": "struct GratitudeBurn.App",
             "members": [
               {
@@ -39889,7 +39924,7 @@
             "label": "_R1Token",
             "offset": 0,
             "slot": "5",
-            "type": "t_contract(R1)34645",
+            "type": "t_contract(R1)34953",
             "contract": "MNDContract",
             "src": "contracts/MNDContract.sol:143"
           },
@@ -39905,7 +39940,7 @@
             "label": "_ndContract",
             "offset": 0,
             "slot": "7",
-            "type": "t_contract(IND)25962",
+            "type": "t_contract(IND)26270",
             "contract": "MNDContract",
             "src": "contracts/MNDContract.sol:145"
           },
@@ -39961,7 +39996,7 @@
             "label": "licenses",
             "offset": 0,
             "slot": "14",
-            "type": "t_mapping(t_uint256,t_struct(License)26008_storage)",
+            "type": "t_mapping(t_uint256,t_struct(License)26316_storage)",
             "contract": "MNDContract",
             "src": "contracts/MNDContract.sol:153"
           },
@@ -40001,7 +40036,7 @@
             "label": "adoptionOracle",
             "offset": 0,
             "slot": "19",
-            "type": "t_contract(IAdoptionOracle)25973",
+            "type": "t_contract(IAdoptionOracle)26281",
             "contract": "MNDContract",
             "src": "contracts/MNDContract.sol:160"
           },
@@ -40217,15 +40252,15 @@
             "label": "contract Controller",
             "numberOfBytes": "20"
           },
-          "t_contract(IAdoptionOracle)25973": {
+          "t_contract(IAdoptionOracle)26281": {
             "label": "contract IAdoptionOracle",
             "numberOfBytes": "20"
           },
-          "t_contract(IND)25962": {
+          "t_contract(IND)26270": {
             "label": "contract IND",
             "numberOfBytes": "20"
           },
-          "t_contract(R1)34645": {
+          "t_contract(R1)34953": {
             "label": "contract R1",
             "numberOfBytes": "20"
           },
@@ -40233,11 +40268,11 @@
             "label": "mapping(address => address)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_struct(License)26008_storage)": {
+          "t_mapping(t_uint256,t_struct(License)26316_storage)": {
             "label": "mapping(uint256 => struct License)",
             "numberOfBytes": "32"
           },
-          "t_struct(License)26008_storage": {
+          "t_struct(License)26316_storage": {
             "label": "struct License",
             "members": [
               {
@@ -40478,7 +40513,7 @@
             "label": "_R1Token",
             "offset": 1,
             "slot": "2",
-            "type": "t_contract(R1)34645",
+            "type": "t_contract(R1)34953",
             "contract": "NDContract",
             "src": "contracts/NDContract.sol:149"
           },
@@ -40518,7 +40553,7 @@
             "label": "_mndContract",
             "offset": 0,
             "slot": "7",
-            "type": "t_contract(IMND)28424",
+            "type": "t_contract(IMND)28732",
             "contract": "NDContract",
             "src": "contracts/NDContract.sol:154"
           },
@@ -40550,7 +40585,7 @@
             "label": "_priceTiers",
             "offset": 0,
             "slot": "11",
-            "type": "t_mapping(t_uint8,t_struct(PriceTier)28465_storage)",
+            "type": "t_mapping(t_uint8,t_struct(PriceTier)28773_storage)",
             "contract": "NDContract",
             "src": "contracts/NDContract.sol:159"
           },
@@ -40558,7 +40593,7 @@
             "label": "licenses",
             "offset": 0,
             "slot": "12",
-            "type": "t_mapping(t_uint256,t_struct(License)28478_storage)",
+            "type": "t_mapping(t_uint256,t_struct(License)28786_storage)",
             "contract": "NDContract",
             "src": "contracts/NDContract.sol:160"
           },
@@ -40638,7 +40673,7 @@
             "label": "poaiManager",
             "offset": 0,
             "slot": "22",
-            "type": "t_contract(IPoAIManager)28434",
+            "type": "t_contract(IPoAIManager)28742",
             "contract": "NDContract",
             "src": "contracts/NDContract.sol:172"
           },
@@ -40646,7 +40681,7 @@
             "label": "adoptionOracle",
             "offset": 0,
             "slot": "23",
-            "type": "t_contract(IAdoptionOracle)28442",
+            "type": "t_contract(IAdoptionOracle)28750",
             "contract": "NDContract",
             "src": "contracts/NDContract.sol:173"
           }
@@ -40850,15 +40885,15 @@
             "label": "contract Controller",
             "numberOfBytes": "20"
           },
-          "t_contract(IAdoptionOracle)28442": {
+          "t_contract(IAdoptionOracle)28750": {
             "label": "contract IAdoptionOracle",
             "numberOfBytes": "20"
           },
-          "t_contract(IMND)28424": {
+          "t_contract(IMND)28732": {
             "label": "contract IMND",
             "numberOfBytes": "20"
           },
-          "t_contract(IPoAIManager)28434": {
+          "t_contract(IPoAIManager)28742": {
             "label": "contract IPoAIManager",
             "numberOfBytes": "20"
           },
@@ -40870,7 +40905,7 @@
             "label": "contract IUniswapV2Router02",
             "numberOfBytes": "20"
           },
-          "t_contract(R1)34645": {
+          "t_contract(R1)34953": {
             "label": "contract R1",
             "numberOfBytes": "20"
           },
@@ -40878,15 +40913,15 @@
             "label": "mapping(bytes32 => bool)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_struct(License)28478_storage)": {
+          "t_mapping(t_uint256,t_struct(License)28786_storage)": {
             "label": "mapping(uint256 => struct License)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint8,t_struct(PriceTier)28465_storage)": {
+          "t_mapping(t_uint8,t_struct(PriceTier)28773_storage)": {
             "label": "mapping(uint8 => struct PriceTier)",
             "numberOfBytes": "32"
           },
-          "t_struct(License)28478_storage": {
+          "t_struct(License)28786_storage": {
             "label": "struct License",
             "members": [
               {
@@ -40928,7 +40963,7 @@
             ],
             "numberOfBytes": "160"
           },
-          "t_struct(PriceTier)28465_storage": {
+          "t_struct(PriceTier)28773_storage": {
             "label": "struct PriceTier",
             "members": [
               {
@@ -41113,7 +41148,7 @@
             "label": "ndContract",
             "offset": 0,
             "slot": "0",
-            "type": "t_contract(IND)34892",
+            "type": "t_contract(IND)35200",
             "contract": "Reader",
             "src": "contracts/Reader.sol:193"
           },
@@ -41121,7 +41156,7 @@
             "label": "mndContract",
             "offset": 0,
             "slot": "1",
-            "type": "t_contract(IMND)34910",
+            "type": "t_contract(IMND)35218",
             "contract": "Reader",
             "src": "contracts/Reader.sol:194"
           },
@@ -41137,7 +41172,7 @@
             "label": "r1Contract",
             "offset": 0,
             "slot": "3",
-            "type": "t_contract(R1)34645",
+            "type": "t_contract(R1)34953",
             "contract": "Reader",
             "src": "contracts/Reader.sol:196"
           },
@@ -41145,7 +41180,7 @@
             "label": "poaiManager",
             "offset": 0,
             "slot": "4",
-            "type": "t_contract(IPoAIManager)34969",
+            "type": "t_contract(IPoAIManager)35277",
             "contract": "Reader",
             "src": "contracts/Reader.sol:197"
           }
@@ -41181,19 +41216,19 @@
             "label": "contract Controller",
             "numberOfBytes": "20"
           },
-          "t_contract(IMND)34910": {
+          "t_contract(IMND)35218": {
             "label": "contract IMND",
             "numberOfBytes": "20"
           },
-          "t_contract(IND)34892": {
+          "t_contract(IND)35200": {
             "label": "contract IND",
             "numberOfBytes": "20"
           },
-          "t_contract(IPoAIManager)34969": {
+          "t_contract(IPoAIManager)35277": {
             "label": "contract IPoAIManager",
             "numberOfBytes": "20"
           },
-          "t_contract(R1)34645": {
+          "t_contract(R1)34953": {
             "label": "contract R1",
             "numberOfBytes": "20"
           }
@@ -41254,7 +41289,7 @@
             "label": "r1Token",
             "offset": 0,
             "slot": "3",
-            "type": "t_contract(R1)34645",
+            "type": "t_contract(R1)34953",
             "contract": "CspEscrow",
             "src": "contracts/CspEscrow.sol:121"
           },
@@ -41410,7 +41445,7 @@
             "label": "contract IUniswapV2Router02",
             "numberOfBytes": "20"
           },
-          "t_contract(R1)34645": {
+          "t_contract(R1)34953": {
             "label": "contract R1",
             "numberOfBytes": "20"
           },
@@ -41533,7 +41568,11 @@
             }
           ]
         }
-      }
+      },
+      "allAddresses": [
+        "0x1c5397f99B1AeE2C113707A0C76fddc536Fdff96",
+        "0x7b9A6C78B617Cc4DA7c53025736D23fDCf8ba742"
+      ]
     },
     "a0c8d5dc11bda402802a4bf4255de8aa7065fd1dfb22c39288a9c0043818aa7d": {
       "address": "0x0a7cA586FccCC278A1E1912a94c6424278755d36",
@@ -41553,7 +41592,7 @@
             "label": "ndContract",
             "offset": 0,
             "slot": "1",
-            "type": "t_contract(IND)31323",
+            "type": "t_contract(IND)31631",
             "contract": "PoAIManager",
             "src": "contracts/PoAIManager.sol:126"
           },
@@ -41561,7 +41600,7 @@
             "label": "mndContract",
             "offset": 0,
             "slot": "2",
-            "type": "t_contract(IMND)31333",
+            "type": "t_contract(IMND)31641",
             "contract": "PoAIManager",
             "src": "contracts/PoAIManager.sol:127"
           },
@@ -41665,7 +41704,7 @@
             "label": "deprecatedNodesTransactionProposals",
             "offset": 0,
             "slot": "15",
-            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(DeprecatedNodesTransitionProposal)31349_storage)dyn_storage))",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(DeprecatedNodesTransitionProposal)31657_storage)dyn_storage))",
             "contract": "PoAIManager",
             "src": "contracts/PoAIManager.sol:148"
           },
@@ -41721,7 +41760,7 @@
             "label": "nodesTransactionProposals",
             "offset": 0,
             "slot": "22",
-            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(NodesTransitionProposal)31354_storage)dyn_storage))",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(NodesTransitionProposal)31662_storage)dyn_storage))",
             "contract": "PoAIManager",
             "src": "contracts/PoAIManager.sol:166"
           },
@@ -41745,7 +41784,7 @@
             "label": "adoptionOracle",
             "offset": 0,
             "slot": "25",
-            "type": "t_contract(IAdoptionOracle)31341",
+            "type": "t_contract(IAdoptionOracle)31649",
             "contract": "PoAIManager",
             "src": "contracts/PoAIManager.sol:171"
           },
@@ -41805,11 +41844,11 @@
             "label": "address[]",
             "numberOfBytes": "32"
           },
-          "t_array(t_struct(DeprecatedNodesTransitionProposal)31349_storage)dyn_storage": {
+          "t_array(t_struct(DeprecatedNodesTransitionProposal)31657_storage)dyn_storage": {
             "label": "struct DeprecatedNodesTransitionProposal[]",
             "numberOfBytes": "32"
           },
-          "t_array(t_struct(NodesTransitionProposal)31354_storage)dyn_storage": {
+          "t_array(t_struct(NodesTransitionProposal)31662_storage)dyn_storage": {
             "label": "struct NodesTransitionProposal[]",
             "numberOfBytes": "32"
           },
@@ -41825,15 +41864,15 @@
             "label": "contract Controller",
             "numberOfBytes": "20"
           },
-          "t_contract(IAdoptionOracle)31341": {
+          "t_contract(IAdoptionOracle)31649": {
             "label": "contract IAdoptionOracle",
             "numberOfBytes": "20"
           },
-          "t_contract(IMND)31333": {
+          "t_contract(IMND)31641": {
             "label": "contract IMND",
             "numberOfBytes": "20"
           },
-          "t_contract(IND)31323": {
+          "t_contract(IND)31631": {
             "label": "contract IND",
             "numberOfBytes": "20"
           },
@@ -41861,11 +41900,11 @@
             "label": "mapping(uint256 => address)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_array(t_struct(DeprecatedNodesTransitionProposal)31349_storage)dyn_storage)": {
+          "t_mapping(t_uint256,t_array(t_struct(DeprecatedNodesTransitionProposal)31657_storage)dyn_storage)": {
             "label": "mapping(uint256 => struct DeprecatedNodesTransitionProposal[])",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_array(t_struct(NodesTransitionProposal)31354_storage)dyn_storage)": {
+          "t_mapping(t_uint256,t_array(t_struct(NodesTransitionProposal)31662_storage)dyn_storage)": {
             "label": "mapping(uint256 => struct NodesTransitionProposal[])",
             "numberOfBytes": "32"
           },
@@ -41881,11 +41920,11 @@
             "label": "mapping(uint256 => mapping(bytes32 => bool))",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(DeprecatedNodesTransitionProposal)31349_storage)dyn_storage))": {
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(DeprecatedNodesTransitionProposal)31657_storage)dyn_storage))": {
             "label": "mapping(uint256 => mapping(uint256 => struct DeprecatedNodesTransitionProposal[]))",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(NodesTransitionProposal)31354_storage)dyn_storage))": {
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_struct(NodesTransitionProposal)31662_storage)dyn_storage))": {
             "label": "mapping(uint256 => mapping(uint256 => struct NodesTransitionProposal[]))",
             "numberOfBytes": "32"
           },
@@ -41893,7 +41932,7 @@
             "label": "mapping(uint256 => uint256)",
             "numberOfBytes": "32"
           },
-          "t_struct(DeprecatedNodesTransitionProposal)31349_storage": {
+          "t_struct(DeprecatedNodesTransitionProposal)31657_storage": {
             "label": "struct DeprecatedNodesTransitionProposal",
             "members": [
               {
@@ -41917,7 +41956,7 @@
             ],
             "numberOfBytes": "96"
           },
-          "t_struct(NodesTransitionProposal)31354_storage": {
+          "t_struct(NodesTransitionProposal)31662_storage": {
             "label": "struct NodesTransitionProposal",
             "members": [
               {
