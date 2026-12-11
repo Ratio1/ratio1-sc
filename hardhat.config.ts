@@ -35,7 +35,9 @@ const config: HardhatUserConfig = {
     },
     baseSepolia: {
       chainId: 84532,
-      url: "https://sepolia.base.org",
+      url:
+        process.env.BASE_SEPOLIA_RPC_URL ||
+        "https://base-sepolia.gateway.tenderly.co",
       accounts,
     },
     base: {
