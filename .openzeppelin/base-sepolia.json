@@ -227,6 +227,76 @@
       "address": "0x7AaE351849305704ab2fF0759Cf683deae31CE71",
       "txHash": "0x1227771a5877c0078bca33f5481e604a293916752119d9fbc61cd8ff507c6904",
       "kind": "transparent"
+    },
+    {
+      "address": "0xb8b6FbD62037b181847740b24DE578FE4b25940D",
+      "txHash": "0x3825afb0a268265d5138bd10fcf3b62d551f88dc4ed2050f2eb31bf9fe6c5049",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2825F96392A070198d12b8A280ccd141582878c8",
+      "txHash": "0xbca2a93f926c0586e0d3bcd4086cec776618b6ca7ec04502a52fe3f128ea8bee",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x31C67AcD343ECB257EdD21cD084cb15E76fAF194",
+      "txHash": "0x946c4a7996a3a2ac144a1c1d523c17845aa7c1c8c3c5066b052e4c76d8b473a1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xba53ec30f5583dBA427E878D66C1b7D33DfBB004",
+      "txHash": "0x70d12d587746f85051f2da49706ab80237e9c6654ea1406cbe8d326daee86724",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xa6b9B0163721BEed14e8b04e4Ee1ea061998A707",
+      "txHash": "0x2d3999607f230e9dc6e1a9e615cf5f7a477ba882cd39f0c6425430a2ba3ad315",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x58b5fC891B159F6d864fff3025f3822748f23b38",
+      "txHash": "0xd555d70aa47c3be1622703c42f8cdb77fc8ff9794383e3f25cf14e45f7ef88d8",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x5eaFc4DDCfd2794Fe1380B0e73a64aa677dA3b8e",
+      "txHash": "0xd63c9b8bb2b433951e0481d267a20d6643774674a9825c15898043a95fd1c2a5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x5194313f17bBb11Dfc441758D866a737fbc909fe",
+      "txHash": "0xec0dd268548fcf6e63f04b3ac94dce4ac8a237ec0968c39c8431ddb22ae9b081",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x47C4bd4bbD25b6A00d7985508CE9fe33075722C0",
+      "txHash": "0x4daa7fbace473807c4949074c75269debbf9f44a580ae46cd64a20c6a1c2c6cc",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xA6531b15c01Be82200389fEeCa008C75bEAbF28F",
+      "txHash": "0xb2bab064a41ba3e36347541357c94388a4f9384712f8d99335361c7afb51f122",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xcA10220C5A9b3293fc57AeF75a7C26C4AE84eE6d",
+      "txHash": "0xfaf34929e1f1025aebf4b474a43a7fd8a0eb38a01ec74d413de5cc653d7f1bc8",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x3ba3440beE3B0dFF4DCD2a870C8693f8295e5F6C",
+      "txHash": "0xdac7e8bbf5e5076bc7e889d4f67d4c40b234f5e8d2bf4520bf07cea7d86926bb",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0c0111f649D8bE1DF9133660492eFAd42ED103d4",
+      "txHash": "0xabaf83a27928d06baecdd2d4fda66825fe28d20beea73e4451b7bb17d418106f",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xdA54D37263102C4435bF282967E09078B9C02F91",
+      "txHash": "0x90ffd9f3c04d48d92704e018c441f54ae8c70a68a101b49d7e3c13382cef3b3a",
+      "kind": "transparent"
     }
   ],
   "impls": {
@@ -41571,6 +41641,7 @@
       },
       "allAddresses": [
         "0x1c5397f99B1AeE2C113707A0C76fddc536Fdff96",
+        "0x4880e89E990506B8DcDbD5a5bE99aEF65A9C5E4D",
         "0x7b9A6C78B617Cc4DA7c53025736D23fDCf8ba742"
       ]
     },
